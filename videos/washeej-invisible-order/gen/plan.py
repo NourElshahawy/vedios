@@ -12,7 +12,7 @@ SHOTS=[
   "he calmly pours and stirs the roasted beans, steam rising in the light beams, smooth slow gimbal move, relaxed and in control", 41),
  ("S05A",C1+" relaxing on the beige sofa in "+LIV+", his smartphone lying face-down on the cushion beside him, small satisfied smile"+ST,
   "he leans back and waits calmly, glances at the phone beside him, subtle natural movement, slow lateral camera move", 51),
- ("S05B",C2+" behind the wooden counter of "+ROA+" at night, looking at a silver laptop with a bright plain screen, tungsten practical lights, quiet, closing time"+ST,
+ ("S05B",C2+" behind the wooden counter of "+ROA+" at night, looking at one unbranded silver laptop with a plain matte lid and no logo, bright plain screen, tungsten practical lights, quiet, closing time, no brand logos anywhere"+ST,
   "slow lateral dolly move, he glances at the laptop screen then calmly starts wiping the counter, unaware of anything wrong", 61),
  ("S01A","extreme macro close-up of a man's fingers typing on a silver laptop keyboard at night inside "+ROA+", burgundy apron out of focus, warm tungsten light, the glow of the screen on his fingertips"+ST,
   "the fingers type quickly and press a key, then the camera pushes rapidly forward toward the glowing screen", 71),
