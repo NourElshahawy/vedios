@@ -2,7 +2,7 @@
 import os,sys,shutil,time,traceback
 from gradio_client import Client, handle_file
 from plan import SHOTS
-ORDER=['S02B','S01C','S07C','S05B','S08A','S03C','S07B']
+ORDER=['S02B','S01C','S05B','S08A','S03C','S07B']
 SHOTS=sorted(SHOTS,key=lambda s: ORDER.index(s[0]) if s[0] in ORDER else 99)
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 F=Client("https://black-forest-labs-flux-1-schnell.hf.space",verbose=False)
